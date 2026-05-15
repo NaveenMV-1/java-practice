@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="batmobile-concept-car-with-neon-lights.jpg" type="image/x-icon">
+    <title>Registration Page </title>
+    <style>
+        body{
+            background-color: rgb(177, 223, 135);
+        }
+        div {
+            background-color: rgb(255, 255, 255);
+            padding: 25px 30px;
+            margin: 20%;
+            border-radius: 10%;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            font-style: oblique;
+            
+
+        }
+        h1{
+            background-color: rgb(85, 132, 189);
+            color: aliceblue;
+            padding: 2%;
+        }
+        button {
+            background-color: rgb(120, 82, 236);
+            color: white;
+            border-radius: 12%;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Student registration form</h1>
+        <form>
+            <label for="sname">Student Name: </label>
+            <input type="text" name="sname" id="sname" required>
+            <br><br>
+            <label for="sfname">Student Father Name: </label>
+            <input type="text" name="sfname" id="sfname" required>
+            <br><br>
+            <label for="smname">Student Mother Name: </label>
+            <input type="text" name="smname" id="smname" required>
+            <br><br>
+            <label for="smailname">Student MailId: </label>
+            <input type="email" name="smailname" id="smailname" required>
+            <br><br>
+            <label for="sphonenum">Student Phone Number:</label>
+            <input type="tel" name="sphonenum" id="sphonenum" required>
+            <br><br>
+            <label for="scourse">Select Course</label>
+            <select name="scourse" id="scourse">
+            <option value="cse">CSE</option>
+            <option value="it">IT</option>
+            <option value="bme">BME</option>
+            </select>
+            <br><br>
+            <label for="sdate">Date of Birth: </label>
+            <input type="date" name="sdate" id="sdate" required>
+            <br><br>
+            <label for="sgender">Gender: </label>
+            <input type="radio" name="sgender" id="sgender"><label for="smale">Male</label>
+            <input type="radio" name="sgender" id="sgender"><label for="sfemale">Female</label>
+            <input type="radio" name="sgender" id="sother"><label for="sother">Others</label>
+            <br><br>
+            <a href=""><button>Submit</button></a>
+
+
+            <!--<select name="bme" id="scourse">BME</select>
+            <select name="it" id="scourse">IT</select> -->
+
+
+
+
+        </form>
+
+    </div>
+</body>
+</html>

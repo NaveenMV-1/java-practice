@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="" type="image/x-icon">
+    <title>Register</title>
+    <style>
+        *{
+            padding: 0%;
+            margin: 0%;
+            box-sizing: border-box;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            
+
+        }
+        body{
+            background: #9c5cb8;
+            background: linear-gradient(62deg, rgba(156, 92, 184, 1) 54%, rgba(83, 101, 237, 1) 93%);
+            
+        }
+        .leftside{
+            background-color: #00b4cf;
+            color: #fff;
+            padding: 105px 35px;
+            margin: 0px;
+            width: 500px;
+            height: 500px;
+            box-shadow: 5px 5px 5px 5px rgb(75, 72, 72);
+        }
+        .leftside h4{
+            font-size: 50px;
+            padding-left: 75px;
+        }
+        .leftside p{
+            font-size: 15px;
+            padding: 0px 55px;
+        }
+        .fullsection{
+            display: flex;
+            flex-direction: row;
+            margin-top: 50px;
+            padding: 50px;
+            justify-content: center;
+            
+            
+        }
+        .fullright{
+            background-color: #fff;
+            padding: 20px 100px;
+            width: 500px;
+            height: 500px;
+            box-shadow: 5px 5px 5px 5px rgb(75, 72, 72);
+            display: flex;
+            justify-content: center;
+            
+        }
+        .rightside h2{
+            font-size: 30px;
+            padding-bottom: 10px;
+            padding-left: 100px;
+        }
+        #name{
+            width:25em;
+            height: 33px;
+            background-color: #eeeeee;
+            border: none;
+        }
+        #email{
+            width:25em;
+            height: 33px;
+            background-color: #eeeeee;
+            border: none;
+        }
+        #company{
+            width:25em;
+            height: 33px;
+            background-color: #eeeeee;
+            border: none;
+        }
+        #phone{
+             width:25em;
+            height: 33px;
+            background-color: #eeeeee;
+            border: none;
+        }
+        #message{
+            width:25em;
+            height: 100px;
+            background-color: #eeeeee;
+            border: none;
+        }
+        .rightside p{
+            font-size: 15px;
+            padding-bottom: 10px;
+        }
+        .btn{
+            width: 35%;
+            height: 40px;
+            border-radius: 25px;
+            margin-left: 100px;
+            border: none;
+            background-color: #00b4cf;
+            color: white;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="fullsection">
+        <div class="leftside">
+            <h4>Let's Chat</h4><br>
+            <p>Whether you have a Question, want to<br> start a project or simply want to connect <br><br>feel free to send me a message  in the<br>        contact form </p>
+
+        </div>
+
+        <section class="fullright">
+            <div class="rightside">
+                <h2>Contact</h2>
+                <p>*Required</p>
+                <div class="input">
+                    <input type="text" name="name" id="name" required placeholder="Name*"><br><br>
+                    <input type="text" name="email" id="email" required placeholder="Email*"><br><br>
+                    <input type="text" name="company" id="company" required placeholder="Company"><br><br>
+                    <input type="tel" name="phone" id="phone" required placeholder="Phone"><br><br>
+                    <div class="message">
+                        <input type="text" name="message" id="message" required placeholder="Message"><br><br>
+                    </div>
+                    
+                        <button class="btn">Submit</button>
+                    </div>
+                </div>
+            </div>
+        
+    
+
+
+        </section>
+</body>
+</html>
